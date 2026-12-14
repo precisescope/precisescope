@@ -1,89 +1,93 @@
-"precisescope"
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=1a1b26&height=120&section=header&text=PRECISESCOPE&fontSize=42&fontColor=7aa2f7&animation=fadeIn&fontAlignY=50&desc=PLAYER%20STATUS%20%2F%20SAVE%20DATA&descAlignY=78&descSize=12&descColor=565f89" width="100%" />
+</p><p align="center">
+  <code>[ PLAYER PROFILE ]</code> &nbsp; <code>[ LV. ??? ]</code> &nbsp; <code>[ ONLINE ]</code>
+</p>---
+
+░ CHARACTER STATUS
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,35:313244,70:7aa2f7,100:bb9af7&height=180&section=header&text=precisescope&fontSize=55&fontColor=cdd6f4&fontAlignY=38&desc=professional%20terminal%20abuser%20:%29&descAlignY=60&descSize=16" width="100%" />
-</p><p align="center">
-  <code>linux enjoyer</code> • <code>unemployed</code> • <code>open-source enthusiast</code>
-</p>┌──(precisescope㉿archlinux)-[~]
-└─$ ./about-me
+  <img src="https://github.com/precisescope.png" width="120" height="120" />
+  <br />
+  <strong>precisescope</strong>
+  <br />
+  <code>TERMINAL ENJOYER</code>
+  <br />
+  <code>STATUS: IDLE</code>
+</p>ATTRIBUTE| DETAILS
+CLASS| "Terminal Enjoyer"
+GUILD| "Open Source"
+RACE| "Human"
+ALIGNMENT| "CLI-first"
+LOCATION| "Somewhere in the terminal"
 
-"$ whoami"
+«I use precisescope as my name (˶ˆᗜˆ˵).
 
-I use precisescope as my name (˶ˆᗜˆ˵).
+Why do I use precisescope as my name? idk myself it's just the name on my proton mail.
 
-Why do I use precisescope as my name?
-idk myself, it's just the name on my proton mail.
+I make anything that feels like doing instead of normal stuff and i spend an awfully long amount of time doing something to not do another thing.
 
-I make anything that feels like doing instead of normal stuff
-and spend an awfully long amount of time doing something
-to not do another thing.
+mostly interested in building anything I can think of software without making it unnecessarily complicated.»
 
-Mostly interested in building anything I can think of
-software without making it unnecessarily complicated.
+░ STATUS BARS
 
-┌──(precisescope㉿archlinux)-[~/interests]
-└─$ ls
+HP  [████████████████████]  ???
+MP  [████████████████████]  ???
+XP  [██████████░░░░░░░░░░]  UNKNOWN
 
-linux-and-its-ecosystem/
-terminal-applications-and-tuis/
-android-and-termux-development/
-C-and-shell-scripting/
-python-sometimes/
-desktop-customization-and-ui-design/
-open-source-software/
+STATUS: Still figuring things out.
 
----
+<sub>Decorative RPG HUD elements. Not real measurements.</sub>
 
-"$ cat ./environment"
+░ QUEST LOG
 
-OS:        Arch Linux (no I'm not a femboy)
-Shell:     Zsh + Powerlevel10k
-Editor:    Neovim + NvChad
-Terminal:  Linux terminal / Termux
-Display:   Wayland
-Workflow:  CLI-first, GUI when it makes sense
+QUEST| DESCRIPTION
+"01"| Linux and its ecosystem
+"02"| Terminal applications and TUIs
+"03"| Android / Termux development
+"04"| C and shell scripting
+"05"| Sometimes Python
+"06"| Desktop customization and UI design
+"07"| Open-source software
 
----
+░ EQUIPMENT
 
-"$ ./toolbox --list"
+OS:       Arch Linux
+Shell:    Zsh + Powerlevel10k
+Editor:   Neovim + NvChad
+Terminal: Linux terminal / Termux
+Display:  Wayland
+Workflow: CLI-first, GUI when it makes sense
+
+░ SKILL TREE
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,python,bash,linux,git,github,neovim&theme=dark" />
-</p>---
+</p>░ PASSIVE TRAITS
 
-"$ ./personality --verbose"
+BUFFS| DEBUFFS
+Likes building from scratch| Spends too much time tweaking terminal aesthetics
+Open-source enjoyer| Probably has an unfinished project somewhere
+Terminal enthusiast| 3 hours fixing 2-pixel UI alignment
+Reads documentation sometimes| Thinks "i could write that myself" (I can't)
+Wants software to be useful AND look good| 
 
-[+] pros "ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧"
-
-+ likes building things from scratch
-+ open-source enjoyer
-+ terminal enthusiast
-+ actually reads documentation sometimes
-+ believes software should be useful AND look good
-+ I'm a human (ˆᗜˆ)
-
-[-] cons "( ꩜ ᯅ ꩜;)⁭ ⁭"
-
-- spends too much time tweaking terminal aesthetics
-  to not look like the cold war era or as bright as the sun
-  (I'm looking directly at the larpers of arch)
-
-- probably has another unfinished project somewhere
-- will spend 3 hours fixing a 2-pixel UI alignment issue
-- occasionally thinks "i could write that myself" (I can't)
-
----
-
-"$ github --stats"
+░ GUILD RECORDS
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=precisescope&show_icons=true&hide_border=true&bg_color=1e1e2e&title_color=bb9af7&icon_color=89b4fa&text_color=cdd6f4&ring_color=7aa2f7" width="95%" />
-</p><p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=precisescope&layout=compact&hide_border=true&bg_color=1e1e2e&title_color=bb9af7&text_color=cdd6f4" width="95%" />
-</p>---
+  <img src="https://github-readme-stats.vercel.app/api?username=precisescope&show_icons=true&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&ring_color=7dcfff" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=precisescope&layout=compact&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" width="100%" />
+</p>░ SAVE SCREEN
 
-┌──(precisescope㉿archlinux)-[~]
-└─$ echo "thanks for stopping by :p"
+┌──────────────────────────────────────┐
+│                                      │
+│   PLAYER: precisescope               │
+│   SAVE STATUS: COMPLETE              │
+│   NEXT OBJECTIVE: UNKNOWN            │
+│                                      │
+│   > echo "thanks for stopping by :p"  │
+│                                      │
+└──────────────────────────────────────┘
 
 <p align="center">
   <sub>built with questionable amounts of caffeine and terminal obsession.</sub>
