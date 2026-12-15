@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="214" viewBox="0 0 480 214" role="img" aria-label="SKILLS">
+<title>SKILLS</title>
+<rect x="1" y="1" width="478" height="212" fill="#181825" rx="14" stroke="#45475a" stroke-width="1.5"/>
+<rect x="24" y="22" width="8" height="8" fill="#89b4fa" rx="2"/>
+<text x="40" y="31" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#89b4fa" font-weight="700" letter-spacing="2.5">SKILLS</text>
+<text x="456" y="31" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6c7086" text-anchor="end">02</text>
+<text x="24" y="56" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8">C</text>
+<rect x="92" y="47" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="109" y="47" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="126" y="47" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="143" y="47" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="160" y="47" width="13" height="9" fill="#313244" rx="2"/>
+<text x="456" y="56" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7f849c" text-anchor="end">systems</text>
+<text x="24" y="83" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8">SHELL</text>
+<rect x="92" y="74" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="109" y="74" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="126" y="74" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="143" y="74" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="160" y="74" width="13" height="9" fill="#89b4fa" rx="2"/>
+<text x="456" y="83" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7f849c" text-anchor="end">daily</text>
+<text x="24" y="110" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8">PYTHON</text>
+<rect x="92" y="101" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="109" y="101" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="126" y="101" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="143" y="101" width="13" height="9" fill="#313244" rx="2"/>
+<rect x="160" y="101" width="13" height="9" fill="#313244" rx="2"/>
+<text x="456" y="110" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7f849c" text-anchor="end">sometimes</text>
+<text x="24" y="137" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8">LINUX</text>
+<rect x="92" y="128" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="109" y="128" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="126" y="128" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="143" y="128" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="160" y="128" width="13" height="9" fill="#89b4fa" rx="2"/>
+<text x="456" y="137" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7f849c" text-anchor="end">home</text>
+<text x="24" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8">NEOVIM</text>
+<rect x="92" y="155" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="109" y="155" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="126" y="155" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="143" y="155" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="160" y="155" width="13" height="9" fill="#313244" rx="2"/>
+<text x="456" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7f849c" text-anchor="end">editor</text>
+<text x="24" y="191" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8">GIT</text>
+<rect x="92" y="182" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="109" y="182" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="126" y="182" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="143" y="182" width="13" height="9" fill="#89b4fa" rx="2"/>
+<rect x="160" y="182" width="13" height="9" fill="#313244" rx="2"/>
+<text x="456" y="191" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7f849c" text-anchor="end">versioned</text>
+</svg>

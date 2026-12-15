@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="169" viewBox="0 0 480 169" role="img" aria-label="STATUS">
+<title>STATUS</title>
+<rect x="1" y="1" width="478" height="167" fill="#181825" rx="14" stroke="#45475a" stroke-width="1.5"/>
+<rect x="24" y="22" width="8" height="8" fill="#a6e3a1" rx="2"/>
+<text x="40" y="31" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a6e3a1" font-weight="700" letter-spacing="2.5">STATUS</text>
+<text x="456" y="31" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6c7086" text-anchor="end">01</text>
+<text x="24" y="56" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8">HP</text>
+<rect x="92" y="47" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="109" y="47" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="126" y="47" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="143" y="47" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="160" y="47" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="177" y="47" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="194" y="47" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="211" y="47" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="228" y="47" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="245" y="47" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="262" y="47" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="279" y="47" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<text x="456" y="56" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7f849c" text-anchor="end">???/???</text>
+<text x="24" y="83" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8">MP</text>
+<rect x="92" y="74" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="109" y="74" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="126" y="74" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="143" y="74" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="160" y="74" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="177" y="74" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="194" y="74" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="211" y="74" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="228" y="74" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="245" y="74" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="262" y="74" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="279" y="74" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<text x="456" y="83" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7f849c" text-anchor="end">???/???</text>
+<text x="24" y="110" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8">XP</text>
+<rect x="92" y="101" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="109" y="101" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="126" y="101" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="143" y="101" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="160" y="101" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="177" y="101" width="13" height="9" fill="#a6e3a1" rx="2"/>
+<rect x="194" y="101" width="13" height="9" fill="#313244" rx="2"/>
+<rect x="211" y="101" width="13" height="9" fill="#313244" rx="2"/>
+<rect x="228" y="101" width="13" height="9" fill="#313244" rx="2"/>
+<rect x="245" y="101" width="13" height="9" fill="#313244" rx="2"/>
+<rect x="262" y="101" width="13" height="9" fill="#313244" rx="2"/>
+<rect x="279" y="101" width="13" height="9" fill="#313244" rx="2"/>
+<text x="456" y="110" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#7f849c" text-anchor="end">UNKNOWN</text>
+<line x1="24" y1="125" x2="456" y2="125" stroke="#313244" stroke-width="1"/>
+<text x="24" y="149" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a6adc8">Still figuring things out.</text>
+</svg>

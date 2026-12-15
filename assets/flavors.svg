@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="132" viewBox="0 0 480 132" role="img" aria-label="Catppuccin flavors: Latte, Frappe, Macchiato, Mocha (in use)">
+<title>Catppuccin flavors: Latte, Frappe, Macchiato, Mocha (in use)</title>
+<rect x="0" y="0" width="480" height="132" fill="none"/>
+<rect x="17.0" y="16" width="104" height="88" fill="#eff1f5" rx="12" stroke="#ccd0da" stroke-width="1.5"/>
+<text x="69.0" y="42" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#4c4f69" font-weight="700" text-anchor="middle" letter-spacing="1.5">LATTE</text>
+<circle cx="48.0" cy="60" r="4" fill="#d20f39"/>
+<circle cx="62.0" cy="60" r="4" fill="#fe640b"/>
+<circle cx="76.0" cy="60" r="4" fill="#8839ef"/>
+<circle cx="90.0" cy="60" r="4" fill="#1e66f5"/>
+<text x="69.0" y="84" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#6c6f85" text-anchor="middle" letter-spacing="1.5">FLAVOR 01</text>
+<rect x="131.0" y="16" width="104" height="88" fill="#303446" rx="12" stroke="#414559" stroke-width="1.5"/>
+<text x="183.0" y="42" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#c6d0f5" font-weight="700" text-anchor="middle" letter-spacing="1.5">FRAPPE</text>
+<circle cx="162.0" cy="60" r="4" fill="#e78284"/>
+<circle cx="176.0" cy="60" r="4" fill="#ef9f76"/>
+<circle cx="190.0" cy="60" r="4" fill="#ca9ee6"/>
+<circle cx="204.0" cy="60" r="4" fill="#8caaee"/>
+<text x="183.0" y="84" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#a5adce" text-anchor="middle" letter-spacing="1.5">FLAVOR 02</text>
+<rect x="245.0" y="16" width="104" height="88" fill="#24273a" rx="12" stroke="#363a4f" stroke-width="1.5"/>
+<text x="297.0" y="42" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#cad3f5" font-weight="700" text-anchor="middle" letter-spacing="1.5">MACCHIATO</text>
+<circle cx="276.0" cy="60" r="4" fill="#ed8796"/>
+<circle cx="290.0" cy="60" r="4" fill="#f5a97f"/>
+<circle cx="304.0" cy="60" r="4" fill="#c6a0f6"/>
+<circle cx="318.0" cy="60" r="4" fill="#8aadf4"/>
+<text x="297.0" y="84" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#a5adcb" text-anchor="middle" letter-spacing="1.5">FLAVOR 03</text>
+<rect x="359.0" y="16" width="104" height="88" fill="#1e1e2e" rx="12" stroke="#cba6f7" stroke-width="2"/>
+<text x="411.0" y="42" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#cdd6f4" font-weight="700" text-anchor="middle" letter-spacing="1.5">MOCHA</text>
+<circle cx="390.0" cy="60" r="4" fill="#f38ba8"/>
+<circle cx="404.0" cy="60" r="4" fill="#fab387"/>
+<circle cx="418.0" cy="60" r="4" fill="#cba6f7"/>
+<circle cx="432.0" cy="60" r="4" fill="#89b4fa"/>
+<text x="411.0" y="84" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#cba6f7" text-anchor="middle" letter-spacing="1.5">IN USE</text>
+</svg>

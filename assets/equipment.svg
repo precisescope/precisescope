@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="241" viewBox="0 0 480 241" role="img" aria-label="EQUIPMENT">
+<title>EQUIPMENT</title>
+<rect x="1" y="1" width="478" height="239" fill="#181825" rx="14" stroke="#45475a" stroke-width="1.5"/>
+<rect x="24" y="22" width="8" height="8" fill="#94e2d5" rx="2"/>
+<text x="40" y="31" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94e2d5" font-weight="700" letter-spacing="2.5">EQUIPMENT</text>
+<text x="456" y="31" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6c7086" text-anchor="end">04</text>
+<text x="24" y="56" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8" letter-spacing="0.5">OS</text>
+<text x="152" y="56" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">Arch Linux</text>
+<text x="24" y="83" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8" letter-spacing="0.5">SHELL</text>
+<text x="152" y="83" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">zsh + powerlevel10k</text>
+<text x="24" y="110" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8" letter-spacing="0.5">EDITOR</text>
+<text x="152" y="110" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">Neovim + NvChad</text>
+<text x="24" y="137" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8" letter-spacing="0.5">TERMINAL</text>
+<text x="152" y="137" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">Termux</text>
+<text x="24" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8" letter-spacing="0.5">WM</text>
+<text x="152" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">Wayland</text>
+<text x="24" y="191" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8" letter-spacing="0.5">VCS</text>
+<text x="152" y="191" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">git · GitHub</text>
+<text x="24" y="218" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8" letter-spacing="0.5">CODE</text>
+<text x="152" y="218" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">C · Shell · Python</text>
+</svg>

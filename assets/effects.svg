@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="214" viewBox="0 0 480 214" role="img" aria-label="STATUS EFFECTS">
+<title>STATUS EFFECTS</title>
+<rect x="1" y="1" width="478" height="212" fill="#181825" rx="14" stroke="#45475a" stroke-width="1.5"/>
+<rect x="24" y="22" width="8" height="8" fill="#f5c2e7" rx="2"/>
+<text x="40" y="31" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#f5c2e7" font-weight="700" letter-spacing="2.5">STATUS EFFECTS</text>
+<text x="456" y="31" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6c7086" text-anchor="end">05</text>
+<text x="24" y="56" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a6e3a1">▲</text>
+<text x="48" y="56" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">reads documentation</text>
+<text x="24" y="83" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a6e3a1">▲</text>
+<text x="48" y="83" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">builds from scratch</text>
+<text x="24" y="110" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#a6e3a1">▲</text>
+<text x="48" y="110" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">open-source enjoyer</text>
+<text x="24" y="137" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#f38ba8">▼</text>
+<text x="48" y="137" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">tweaks pixels for hours</text>
+<text x="24" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#f38ba8">▼</text>
+<text x="48" y="164" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">unfinished side projects</text>
+<text x="24" y="191" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#f38ba8">▼</text>
+<text x="48" y="191" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">"i could write that" (no)</text>
+</svg>
