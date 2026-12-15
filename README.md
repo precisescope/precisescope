@@ -1,33 +1,31 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=1a1b26&height=120&section=header&text=PRECISESCOPE&fontSize=42&fontColor=7aa2f7&animation=fadeIn&fontAlignY=50&desc=16-BIT%20PLAYER%20HUD%20%2F%2F%20SAVE%20DATA&descAlignY=78&descSize=12&descColor=565f89" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=1a1b26&height=110&section=header&text=PRECISESCOPE&fontSize=40&fontColor=7aa2f7&animation=fadeIn&fontAlignY=45&desc=16-BIT%20HUD%20%2F%2F%20SAVE%20DATA&descAlignY=75&descSize=12&descColor=7dcfff" width="100%" />
 </p>
 
 <p align="center">
   <code>▶ PRESS START</code> &nbsp; <code>LV. ???</code> &nbsp; <code>● ONLINE</code>
 </p>
 
----
-
-<p align="center"><code>◆ CHARACTER ◆</code></p>
-
 <p align="center">
-  <img src="https://github.com/precisescope.png" width="120" height="120" />
+  <code>▛▀▀▀▀▀▀▀▀▀▜</code>
+  <br />
+  <img src="https://github.com/precisescope.png" width="96" height="96" />
+  <br />
+  <code>▙▄▄▄▄▄▄▄▄▄▟</code>
   <br />
   <strong>precisescope</strong>
   <br />
-  <code>TERMINAL ENJOYER</code>
-  <br />
-  <code>STATUS: IDLE</code>
+  <code>CLASS ▸ TERMINAL ENJOYER</code> &nbsp; <code>STATUS ▸ IDLE</code>
 </p>
 
 ```
-┌─ PLAYER DATA ────────────────────────────────┐
-│ CLASS       Terminal Enjoyer                 │
-│ GUILD       Open Source                      │
-│ RACE        Human                            │
-│ ALIGNMENT   CLI-first                        │
-│ LOCATION    Somewhere in the terminal        │
-└──────────────────────────────────────────────┘
+┌─ PLAYER DATA ───────────────────────┐
+│ CLASS     Terminal Enjoyer          │
+│ GUILD     Open Source               │
+│ RACE      Human                     │
+│ ALIGNMENT CLI-first                 │
+│ LOCATION  Somewhere in the terminal │
+└─────────────────────────────────────┘
 ```
 
 <p align="center"><code>◆ PROLOGUE ◆</code></p>
@@ -40,90 +38,78 @@
 >
 > Mostly interested in building anything I can think of in software without making it unnecessarily complicated.»
 
-<p align="center"><code>◆ STATUS ◆</code></p>
-
 ```
-┌─ STATUS ─────────────────────────────────────┐
-│ HP  [████████████████████]  ???/???          │
-│ MP  [████████████████████]  ???/???          │
-│ XP  [██████████░░░░░░░░░░]  UNKNOWN          │
-│ ──────────────────────────────────────────── │
-│ STATUS  Still figuring things out.           │
-└──────────────────────────────────────────────┘
+┌─ STATUS ────────────────────────────┐
+│ HP [████████████]  ???/???          │
+│ MP [████████████]  ???/???          │
+│ XP [██████░░░░░░]  UNKNOWN          │
+│ ─────────────────────────────────── │
+│ STATUS  Still figuring things out.  │
+└─────────────────────────────────────┘
 ```
 
-<p align="center"><sub>Decorative RPG HUD elements. Not real measurements.</sub></p>
+<p align="center"><sub>Decorative HUD elements. Not real measurements.</sub></p>
+
+```
+┌─ SKILLS ────────────────────────────┐
+│ C        ▰▰▰▰▱                      │
+│ SHELL    ▰▰▰▰▰                      │
+│ PYTHON   ▰▰▰▱▱                      │
+│ LINUX    ▰▰▰▰▰                      │
+│ NEOVIM   ▰▰▰▰▱                      │
+│ GIT      ▰▰▰▰▱                      │
+└─────────────────────────────────────┘
+```
 
 <p align="center"><code>◆ QUEST LOG ◆</code></p>
 
-```
-┌─ QUEST LOG ──────────────────────────────────┐
-│ > 01  Linux and its ecosystem                │
-│   02  Terminal applications and TUIs         │
-│   03  Android / Termux development           │
-│   04  C and shell scripting                  │
-│   05  Sometimes Python                       │
-│   06  Desktop customization and UI design    │
-│   07  Open-source software                   │
-└──────────────────────────────────────────────┘
-```
+<p align="center">
+  <code>▸ 01</code> Linux &amp; ecosystem<br />
+  <code>▸ 02</code> Terminal apps &amp; TUIs<br />
+  <code>▸ 03</code> Android / Termux<br />
+  <code>▸ 04</code> C &amp; shell scripting<br />
+  <code>▸ 05</code> Python<br />
+  <code>▸ 06</code> UI &amp; desktop ricing<br />
+  <code>▸ 07</code> Open source
+</p>
 
 <p align="center"><code>◆ EQUIPMENT ◆</code></p>
 
-```
-┌─ EQUIPMENT ──────────────────────────────────┐
-│ OS        Arch Linux                         │
-│ SHELL     Zsh + Powerlevel10k                │
-│ EDITOR    Neovim + NvChad                    │
-│ TERMINAL  Linux terminal / Termux            │
-│ DISPLAY   Wayland                            │
-│ STYLE     CLI-first, GUI when it makes sense │
-└──────────────────────────────────────────────┘
-```
-
-<p align="center"><code>◆ ABILITIES ◆</code></p>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,bash,linux,git,github,neovim&theme=dark" />
+  <code>OS</code> Arch Linux &nbsp;·&nbsp; <code>SHELL</code> zsh + p10k &nbsp;·&nbsp; <code>EDITOR</code> Neovim
+  <br />
+  <code>TERM</code> Termux &nbsp;·&nbsp; <code>WM</code> Wayland &nbsp;·&nbsp; <code>VCS</code> git / GitHub
+  <br />
+  <code>CODE</code> C · Shell · Python &nbsp;·&nbsp; <code>STYLE</code> CLI-first, GUI when it counts
 </p>
 
-<p align="center"><code>◆ STATUS EFFECTS ◆</code></p>
+```
+┌─ STATUS EFFECTS ────────────────────┐
+│ ▲ reads documentation               │
+│ ▲ builds from scratch               │
+│ ▲ open-source enjoyer               │
+│ ▼ tweaks pixels for hours           │
+│ ▼ unfinished side projects          │
+│ ▼ 'i could write that' (no)         │
+└─────────────────────────────────────┘
+```
 
-| ▲ BUFFS | ▼ DEBUFFS |
-| --- | --- |
-| Likes building from scratch | Spends too much time tweaking terminal aesthetics |
-| Open-source enjoyer | Probably has an unfinished project somewhere |
-| Terminal enthusiast | 3 hours fixing 2-pixel UI alignment |
-| Reads documentation sometimes | Thinks "i could write that myself" (I can't) |
-| Wants software to be useful AND look good | |
+<p align="center"><code>◆ SAVE DATA ◆</code></p>
 
-<p align="center"><code>◆ GUILD RECORDS ◆</code></p>
+```
+┌─ SAVE FILE ─────────────────────────┐
+│ PLAYER    precisescope              │
+│ SLOT      01                        │
+│ STATUS    COMPLETE                  │
+│ NEXT      UNKNOWN                   │
+└─────────────────────────────────────┘
+```
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=precisescope&show_icons=true&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&ring_color=7dcfff" width="100%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=precisescope&layout=compact&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=precisescope&theme=tokyonight&hide_border=true&show_icons=true&card_width=380" width="380" />
+  <br />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=precisescope&theme=tokyonight&hide_border=true&layout=compact&card_width=380" width="380" />
 </p>
-
-<p align="center"><code>◆ SAVE FILE ◆</code></p>
-
-```
-┌─ SAVE FILE ──────────────────────────────────┐
-│  PLAYER: precisescope                        │
-│  SAVE STATUS: COMPLETE                       │
-│  NEXT OBJECTIVE: UNKNOWN                     │
-│                                              │
-│  > CONTINUE                                  │
-│    NEW GAME+                                 │
-│    OPTIONS                                   │
-└──────────────────────────────────────────────┘
-```
-
-```
-┌──────────────────────────────────────────────┐
-│  > echo "thanks for stopping by :p"          │
-│  _                                           │
-└──────────────────────────────────────────────┘
-```
 
 <p align="center">
   <code>▸ INSERT COIN TO CONTINUE</code>
