@@ -24,5 +24,5 @@
 <text x="28" y="280" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8" letter-spacing="0.5">ALIGNMENT</text>
 <text x="152" y="280" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">CLI-first</text>
 <text x="28" y="308" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#a6adc8" letter-spacing="0.5">LOCATION</text>
-<text x="152" y="308" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">Somewhere in the terminal</text>
+<text x="152" y="308" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#cdd6f4">probably in a random corner of a terminal</text>
 </svg>

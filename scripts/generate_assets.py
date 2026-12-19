@@ -159,8 +159,8 @@ def banner():
         rect(0, 0, w, h, M["base"]),
         # soft glow behind the title
         '<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">'
-        f'<stop offset="0" stop-color="{M["mauve"]}"/><stop offset="0.35" stop-color="{M["blue"]}"/>'
-        f'<stop offset="0.65" stop-color="{M["teal"]}"/><stop offset="1" stop-color="{M["peach"]}"/>'
+        f'<stop offset="0" stop-color="{M["lavender"]}"/><stop offset="0.5" stop-color="{M["sky"]}"/>'
+        f'<stop offset="1" stop-color="{M["teal"]}"/>'
         "</linearGradient>"
         '<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">'
         f'<stop offset="0" stop-color="{M["mauve"]}" stop-opacity="0.20"/>'
@@ -277,7 +277,7 @@ def player_card():
         ("GUILD", "Open Source"),
         ("RACE", "Human"),
         ("ALIGNMENT", "CLI-first"),
-        ("LOCATION", "Somewhere in the terminal"),
+        ("LOCATION", "probably in a random corner of a terminal"),
     ]
     y = 196
     for label, value in attrs:
