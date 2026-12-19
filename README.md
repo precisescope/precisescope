@@ -8,10 +8,6 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/precisescope/precisescope/main/assets/flavors.svg" width="480" alt="Catppuccin flavors: Latte, Frappe, Macchiato, Mocha (in use)" />
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/precisescope/precisescope/main/assets/prologue.svg" width="480" alt="Prologue: a short introduction" />
 </p>
 

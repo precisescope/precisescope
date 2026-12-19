@@ -169,23 +169,43 @@ def banner():
         f'<ellipse cx="450" cy="100" rx="380" ry="90" fill="url(#glow)"/>',
     ]
 
-    # cat mascot
+    # helmet mascot with a pixel smiley (animated)
+    ox, oy = 26, 25  # face pixel grid origin (7x7 grid of 4px pixels)
+
+    def pix(c, r, extra=""):
+        return (f'<rect x="{ox + c * 4}" y="{oy + r * 4}" width="3" height="3" rx="0.6" '
+                f'fill="{M["yellow"]}">{extra}</rect>')
+
+    blink = ('<animate attributeName="opacity" values="1;1;0;1" '
+             'keyTimes="0;0.86;0.92;1" dur="4.2s" repeatCount="indefinite"/>')
+    face = "".join(
+        [pix(c, r, blink) for c, r in ((1, 1), (2, 1), (1, 2), (2, 2),
+                                      (4, 1), (5, 1), (4, 2), (5, 2))]
+        + [pix(1, 4), pix(5, 4), pix(2, 5), pix(3, 5), pix(4, 5)]
+    )
+
     body += [
-        '<g transform="translate(72,62) scale(1.7)">',
-        f'<path d="M2 18 L7 0 L21 11 Z" fill="{M["mauve"]}"/>',
-        f'<path d="M42 18 L37 0 L23 11 Z" fill="{M["mauve"]}"/>',
-        f'<path d="M8 14 L10 5 L17 11 Z" fill="{M["pink"]}"/>',
-        f'<path d="M36 14 L34 5 L27 11 Z" fill="{M["pink"]}"/>',
-        f'<rect x="0" y="9" width="44" height="34" rx="15" fill="{M["mauve"]}"/>',
-        f'<ellipse cx="14" cy="25" rx="2.6" ry="3.6" fill="{M["base"]}"/>',
-        f'<ellipse cx="30" cy="25" rx="2.6" ry="3.6" fill="{M["base"]}"/>',
-        f'<ellipse cx="7" cy="31" rx="3.4" ry="1.7" fill="{M["pink"]}" opacity="0.85"/>',
-        f'<ellipse cx="37" cy="31" rx="3.4" ry="1.7" fill="{M["pink"]}" opacity="0.85"/>',
-        f'<path d="M19 31 L25 31 L22 34 Z" fill="{M["pink"]}"/>',
-        f'<path d="M22 34 q-3 4 -6 2 M22 34 q3 4 6 2" stroke="{M["base"]}" stroke-width="1.4" '
+        '<g transform="translate(72,64) scale(1.45)">',
+        "<g>",
+        '<animateTransform attributeName="transform" type="translate" '
+        'values="0 0;0 2.5;0 0" dur="3.6s" repeatCount="indefinite"/>',
+        # side pods
+        rect(1, 38, 9, 18, M["surface0"], rx=4, stroke=M["surface1"], sw=1),
+        rect(70, 38, 9, 18, M["surface0"], rx=4, stroke=M["surface1"], sw=1),
+        # shell
+        f'<path d="M10 46 Q10 10 40 10 Q70 10 70 46 L70 54 Q70 66 56 66 L24 66 Q10 66 10 54 Z" '
+        f'fill="{M["surface1"]}" stroke="{M["mauve"]}" stroke-width="1.5"/>',
+        # beacon
+        f'<circle cx="40" cy="8" r="3" fill="{M["peach"]}">'
+        '<animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>'
+        "</circle>",
+        # visor
+        rect(13, 20, 54, 38, "none", rx=17, stroke=M["mauve"], sw=2),
+        rect(16, 23, 48, 32, M["crust"], rx=14),
+        f'<path d="M22 31 Q26 24 35 23" stroke="#ffffff" stroke-opacity="0.08" stroke-width="3" '
         'fill="none" stroke-linecap="round"/>',
-        f'<path d="M6 31 L-1 29 M6 34 L-1 35 M38 31 L45 29 M38 34 L45 35" stroke="{M["pink"]}" '
-        'stroke-width="1.2" stroke-linecap="round"/>',
+        face,
+        "</g>",
         "</g>",
     ]
 
