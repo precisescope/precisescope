@@ -13,7 +13,8 @@ Broke, jobless, and occasionally touching grass.
       critically low for no apparent reason
       <br><br>
       <strong>Engine</strong><br>
-      insomnia, boredom, sometimes vibing   ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
+      insomnia, boredom, sometimes vibing<br>
+      ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
       <br><br>
       <strong>Worktimes</strong><br>
       whenever there's free time ¯\_(ツ)_/¯
