@@ -2,6 +2,8 @@
 
 Broke, jobless, and occasionally touching grass.
 
+<img src="https://raw.githubusercontent.com/precisescope/precisescope/main/assets/dracula.svg" width="560" height="6" alt="OpenCode Dracula theme palette">
+
 <table>
   <tr>
     <td valign="top">

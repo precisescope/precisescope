@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="6" viewBox="0 0 560 6" role="img" aria-labelledby="dracula-title">
+  <title id="dracula-title">OpenCode Dracula theme palette</title>
+  <rect width="560" height="6" fill="#282a36"/>
+  <rect x="70" width="70" height="6" fill="#bd93f9"/>
+  <rect x="140" width="70" height="6" fill="#ff79c6"/>
+  <rect x="210" width="70" height="6" fill="#8be9fd"/>
+  <rect x="280" width="70" height="6" fill="#50fa7b"/>
+  <rect x="350" width="70" height="6" fill="#ffb86c"/>
+  <rect x="420" width="70" height="6" fill="#f1fa8c"/>
+  <rect x="490" width="70" height="6" fill="#ff5555"/>
+</svg>
